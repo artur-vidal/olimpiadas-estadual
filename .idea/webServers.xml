@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="b01d2701-5018-40b5-9d4c-f058b777cade" name="Servidor" url="http://localhost/olimpiadas-estadual">
+        <fileTransfer rootFolder="/var/www/html/olimpiadas-estadual" accessType="SFTP" host="localhost" port="2222" sshConfigId="bd38837c-443b-4799-9f08-1aa28241b6b1" sshConfig="root@localhost:2222 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
