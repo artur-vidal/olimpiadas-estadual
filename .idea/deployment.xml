@@ -6,7 +6,12 @@
         <serverdata>
           <mappings>
             <mapping deploy="/vue-transicoes" local="$PROJECT_DIR$/vue-transicoes/dist" web="/vue-transicoes" />
+            <mapping deploy="/laravel-negocios-src" local="$PROJECT_DIR$/laravel-negocios" web="/laravel-negocios" />
           </mappings>
+          <excludedPaths>
+            <excludedPath local="true" path="$PROJECT_DIR$/laravel-negocios/vendor" />
+            <excludedPath local="true" path="$PROJECT_DIR$/laravel-negocios/composer.lock" />
+          </excludedPaths>
         </serverdata>
       </paths>
     </serverData>
