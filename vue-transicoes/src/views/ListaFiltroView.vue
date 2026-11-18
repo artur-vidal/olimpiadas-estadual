@@ -14,6 +14,13 @@ const dadosFiltrados = computed(() => {
 
   return dados.value.filter((el) => (new RegExp(RegExp.escape(searchQuery.value), 'gi')).test(el.title))
 });
+
+function onBeforeLeave(el) {
+  el.style.top = `${el.offsetTop}px`;
+  el.style.left = `${el.offsetLeft}px`;
+  el.style.width = `${el.offsetWidth}px`;
+  el.style.height = `${el.offsetHeight}px`;
+}
 </script>
 
 <template>
@@ -26,7 +33,7 @@ const dadosFiltrados = computed(() => {
     </div>
 
     <template v-if="dados !== null">
-      <TransitionGroup name="lista" tag="ul" class="position-relative list-group list-group-flush mb-3 overflow-auto" style="height: 20rem;" appear>
+      <TransitionGroup @before-leave="onBeforeLeave" name="lista" tag="ul" class="position-relative list-group list-group-flush mb-3 overflow-auto" style="height: 20rem;" appear>
         <li class="list-group-item" v-for="item in dadosFiltrados" :key="item.id">{{ item.title }}</li>
       </TransitionGroup>
     </template>
@@ -38,7 +45,7 @@ const dadosFiltrados = computed(() => {
 .lista-move,
 .lista-enter-active,
 .lista-leave-active {
-  transition: all .5s ease;
+  transition: all 500ms ease;
 }
 
 .lista-leave-active { position: absolute; }
