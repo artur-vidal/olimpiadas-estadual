@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import ListaView from "@/views/ListaView.vue";
 import HomeView from "@/views/HomeView.vue";
+import ListaSimplesView from "@/views/ListaSimplesView.vue";
+import ListaFiltroView from "@/views/ListaFiltroView.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -13,7 +14,12 @@ const router = createRouter({
     {
       path: '/lista',
       name: 'lista',
-      component: ListaView
+      component: ListaSimplesView
+    },
+    {
+      path: '/lista-filtros',
+      name: 'listaFiltros',
+      component: ListaFiltroView
     }
   ],
 })

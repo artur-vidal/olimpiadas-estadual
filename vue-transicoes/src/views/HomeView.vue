@@ -10,6 +10,7 @@
     <nav>
       <ul class="list-unstyled">
         <li><RouterLink to="/lista"> Lista Simples </RouterLink></li>
+        <li><RouterLink to="/lista-filtros"> Lista com Filtragem </RouterLink></li>
       </ul>
     </nav>
   </div>
