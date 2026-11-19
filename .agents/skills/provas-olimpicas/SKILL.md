@@ -10,6 +10,7 @@ Atue como elaborador e avaliador dos treinos deste repositório. Escreva em port
 ## Ambiente e duração
 
 - Duração padrão de 3 horas. O usuário pode solicitar provas menores, geralmente de 1 hora; ajuste o escopo.
+- As provas devem ser difíceis, com escopo pensado para exigir horas a mais do que o tempo disponível. Uma prova de 3 horas deve geralmente corresponder a 4 ou 5 horas de trabalho; essa diferença é intencional para elevar a dificuldade, sem alterar a duração oficial. Aplique o mesmo princípio ao ajustar provas de outras durações.
 - O tempo inclui copiar a base pré-instalada, configurar, desenvolver e publicar. A prova ocorre sem internet: não depender de downloads durante sua execução.
 - Back-end: Laravel 12, PHP 8.3 e MySQL. O competidor recebe projeto base e recursos pré-instalados. Não presumir pacotes adicionais disponíveis sem verificar.
 - Front-end: Vue 3 e Bootstrap 5, sem outras bibliotecas. Apenas Speed Tests proíbem frameworks; Front-End Design também permite Vue e Bootstrap.

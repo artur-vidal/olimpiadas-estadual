@@ -1,7 +1,0 @@
-Materiais da prova Ponto Equipamentos
-
-Os CSV estão em UTF-8, separados por vírgula e possuem cabeçalho.
-Os códigos identificam os registros de apoio; a modelagem interna é livre.
-referencia-emprestimos.png: referência geral da tela inicial, com banco sem empréstimos.
-identidade.json e marca.svg: identidade visual local.
-As regras e os dados obrigatórios estão definidos no enunciado.
