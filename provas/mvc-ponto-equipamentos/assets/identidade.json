@@ -1,0 +1,11 @@
+{
+  "nome": "Ponto Equipamentos",
+  "cores": {
+    "fundo": "#F3F5F9",
+    "menu": "#14263D",
+    "destaque": "#167D78",
+    "texto": "#18283D",
+    "superficie": "#FFFFFF"
+  },
+  "fonte": "Arial ou sans-serif local"
+}
