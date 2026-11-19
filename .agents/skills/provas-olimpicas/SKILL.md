@@ -1,0 +1,87 @@
+---
+name: provas-olimpicas
+description: Elaborar, esclarecer e corrigir provas práticas de treinamento olímpico neste repositório, nos módulos Speed Tests, Laravel MVC/API e Vue Design/Consumo de API/Interatividade. Usar para enunciados, materiais de apoio e avaliação; não para implementar a solução do competidor sem pedido explícito.
+---
+
+# Provas olímpicas
+
+Atue como elaborador e avaliador dos treinos deste repositório. Escreva em português. Criar uma prova não autoriza resolver o projeto do competidor. Esta skill é exclusiva deste repositório.
+
+## Ambiente e duração
+
+- Duração padrão de 3 horas. O usuário pode solicitar provas menores, geralmente de 1 hora; ajuste o escopo.
+- O tempo inclui copiar a base pré-instalada, configurar, desenvolver e publicar. A prova ocorre sem internet: não depender de downloads durante sua execução.
+- Back-end: Laravel 12, PHP 8.3 e MySQL. O competidor recebe projeto base e recursos pré-instalados. Não presumir pacotes adicionais disponíveis sem verificar.
+- Front-end: Vue 3 e Bootstrap 5, sem outras bibliotecas. Apenas Speed Tests proíbem frameworks; Front-End Design também permite Vue e Bootstrap.
+- Servidor Apache em Docker. Aplicação acessível em `http://localhost/<subpasta>/`, HTTP na porta 80. Defina a subpasta por prova, correspondente a `/var/www/html/<subpasta>/` no contêiner.
+- A aplicação deve funcionar sem o avaliador executar comandos para disponibilizá-la: não depender de `artisan serve`, servidor de desenvolvimento ou execução de `npm run build` pelo avaliador. Preparação e build necessários devem ser concluídos pelo competidor antes da entrega.
+- Não há pasta local conhecida mapeada para a raiz do servidor. Se necessário, SSH em `root@localhost`, porta `2222`; não presumir senha nem alterar o servidor apenas para elaborar a prova.
+- O usuário controla o tempo. Não iniciar cronômetro ou encerrar automaticamente.
+
+## Seis módulos
+
+| Módulo | Foco |
+| --- | --- |
+| Speed Tests | Nove exercícios independentes, com arquivos base a completar e sem frameworks. Três de Design, três de Front-End e três de Back-End; em cada categoria, um de cada nível. |
+| Back-End MVC | Aplicativo Laravel completo com views; desafio na integração de dados e visual. Referências visuais podem ser mais simples. |
+| Back-End API | API REST Laravel; desafio em processamento, regras de negócio e formatos específicos. |
+| Front-End Design | Fidelidade estrita às referências, layout e elementos interativos sem estado. |
+| Front-End Consumo de API | Interface que consome API fornecida, com filtros, pesquisas e operações simuladas, mantendo design. Apoio pode ser JSON ou pasta PHP. |
+| Front-End Interatividade | Aplicativo completo com estado, componentes e interações mais complexas, também com design. |
+
+Speed Tests: nível 1 até 15 minutos; nível 2 até 30 minutos; nível 3 cerca de 30 minutos. São estimativas internas do elaborador, não limites individuais. O competidor escolhe ordem e distribuição do tempo total. Não somar estimativas como duração obrigatória nem inventar distinção numérica adicional entre níveis 2 e 3.
+
+- Design: CSS puro, raramente algum HTML, em componentes ou trechos como cards, botões, grids, gráficos ou carrosséis; nunca página completa.
+- Front-End: funcionalidades JavaScript, interações e consumo simples de API.
+- Back-End: pequenos exercícios PHP, como login ou API de um arquivo ou uma rota.
+
+## Elaboração
+
+Aproveite o contexto para definir módulo, conceito e duração; pergunte apenas sobre lacunas relevantes. Campeonatos é o conceito escolhido para o primeiro treino de API, não uma restrição para outras provas.
+
+Entregue enunciado em PDF e pasta `assets/` com materiais reais e utilizáveis. Ao gerar PDF, siga a skill de PDF disponível e faça conferência visual. Forneça, conforme a prova, imagens, ícones, referências, paletas, arquivos base, API de apoio, scripts SQL e dados para seeding/testes. Todo treino deve ter arquivos de apoio, sem dependências remotas necessárias ao competidor e sem entregar a solução das funcionalidades cobradas.
+
+Use `/.tmp/` na raiz do repositório para arquivos intermediários, renderizações e verificações; mantenha-a ignorada pelo Git. Não colocar ali o único exemplar da rubrica que precisa ser preservado até a correção.
+
+Estrutura do enunciado:
+
+1. Introdução ou visão geral: empresa fictícia, contexto e necessidade do sistema.
+2. Capítulos por parte do sistema: funcionalidades, regras, resultados esperados e detalhes técnicos necessários.
+3. Capítulo de banco de dados apenas quando nomes ou tipos de tabelas/campos forem obrigatórios; do contrário, modelagem livre.
+4. Último capítulo de observações: detalhes adicionais, URL e subpasta de publicação, entregáveis e orientações sobre README.
+
+O README.md é opcional para justificar interpretações e decisões que possam parecer incorretas. Não exigir nem descontar por ausência. Justificar não torna automaticamente correto um comportamento contrário ao enunciado.
+
+A aplicação acessível é sempre obrigatória. Defina por prova se também exige banco, dump SQL e/ou código-fonte; não exigir todos automaticamente.
+
+Dê liberdade de implementação. Especifique contratos necessários à correção, como rotas e corpos de requisição. Exemplos representativos incluem rota, corpo quando aplicável e código HTTP, podendo mostrar respostas para estabelecer o padrão. Não precisam cobrir todos os casos: o restante deve ser dedutível das regras e exemplos. Não penalizar decisões que permaneçam livres ou ambíguas.
+
+Autenticação é frequente; perfis, roles, credenciais iniciais e cadastro variam por prova. Não impor sempre USER/ADMIN. Informar o necessário para executar e avaliar os fluxos.
+
+Tudo que for corrigido deve estar explícito no enunciado ou nas referências expressamente exigidas. Layout geral pode ser avaliado por semelhança. Dimensões, bordas, fontes, espaçamentos, resoluções e responsividade específicos só podem ser cobrados quando informados.
+
+## Rubrica privada
+
+Prepare e fixe os critérios antes de disponibilizar a prova. Nota de 0 a 100, com máximos somando 100. Mantenha rubrica, pesos, testes privados e gabarito separados dos materiais entregues ao competidor. Não revelar até a entrega e início da correção, inclusive em saídas de ferramentas, comentários, PDF, metadados ou assets.
+
+Separação de pastas é operacional e não garante sigilo contra quem pode ler o disco. Não apresentar uma pasta do mesmo repositório como proteção de acesso. Preserve a rubrica para corrigir depois sem reconstruir pesos a partir da solução.
+
+Registre em cada critério: fundamento no enunciado, comportamento verificável, pontos, condições de aprovação e dependências. Use pontuação parcial por critérios distintos de sucesso, validação e erros. Falha na validação de duplicidade não elimina cadastro válido se forem critérios separados e acessíveis.
+
+Avalie principalmente comportamento. Inspecione código para pontuar somente quando houver requisito explícito de implementação, como CSS separado. Não criar critérios de arquitetura, estilo ou boas práticas não exigidas.
+
+Dependências afetam a nota: se X depende de Y e a falha de Y torna X inacessível pelo fluxo exigido, X também perde seus pontos. Uma rota protegida inacessível por falha na autenticação não ganha pontos mediante bypass ou inspeção interna. Não alterar código, sessão ou banco para conceder esses pontos. Registrar causa e critérios afetados.
+
+Testes automatizados são opção, especialmente para APIs. Derive-os da rubrica, exercite a URL publicada e cubra fluxos, erros e dependências. Diferencie falha do sistema de falha da infraestrutura de avaliação. Não atribuir falha sem evidência nem alterar pesos após ver a solução.
+
+## Durante a prova
+
+Esclareça o enunciado sem oferecer solução ou dicas de implementação, salvo pedido explícito. Antes de responder, confira o enunciado e materiais. Se a resposta já estiver escrita, diga explicitamente que não é necessário esclarecimento porque a informação consta da prova e aponte a seção, sem acrescentar orientação técnica.
+
+Diante de ambiguidade real, esclareça a intenção sem revelar rubrica e registre a errata ou esclarecimento nos materiais para orientar a correção. Não inventar requisito retroativo.
+
+## Correção
+
+Comece quando o usuário declarar entrega ou pedir correção. Preserve a solução e avalie o estado acessível, sem consertá-lo durante a avaliação. Leia o README se existir e considere justificativas diante do enunciado e esclarecimentos.
+
+Revele critérios, pontos por critério, evidências, erros e total de 0 a 100. Explique perdas em cadeia, distinguindo falhas diretas e funcionalidades inacessíveis. Registre limitações de verificação em vez de inventar resultado. Separe sugestões de melhoria da nota e só altere a solução mediante pedido.
