@@ -39,6 +39,8 @@ Speed Tests: nível 1 até 15 minutos; nível 2 até 30 minutos; nível 3 cerca 
 
 Aproveite o contexto para definir módulo, conceito e duração; pergunte apenas sobre lacunas relevantes. Campeonatos é o conceito escolhido para o primeiro treino de API, não uma restrição para outras provas.
 
+Escreva enunciados diretos. Não inclua especificações de versão, instruções ou listas de entrega, nem explicações sobre o que não é exigido. As informações de ambiente desta skill orientam a elaboração internamente, sem serem reproduzidas no enunciado. Para tempo e acesso, basta informar: "Você terá X horas para desenvolver a aplicação" e "A aplicação deve ser acessível em http://localhost/<subpasta>/". Preserve os requisitos funcionais e contratos necessários à correção.
+
 Entregue enunciado em PDF e pasta `assets/` com materiais reais e utilizáveis. Ao gerar PDF, siga a skill de PDF disponível e faça conferência visual. Forneça, conforme a prova, imagens, ícones, referências, paletas, arquivos base, API de apoio, scripts SQL e dados para seeding/testes. Todo treino deve ter arquivos de apoio, sem dependências remotas necessárias ao competidor e sem entregar a solução das funcionalidades cobradas.
 
 Use `/.tmp/` na raiz do repositório para arquivos intermediários, renderizações e verificações; mantenha-a ignorada pelo Git. Não colocar ali o único exemplar da rubrica que precisa ser preservado até a correção.
@@ -48,11 +50,11 @@ Estrutura do enunciado:
 1. Introdução ou visão geral: empresa fictícia, contexto e necessidade do sistema.
 2. Capítulos por parte do sistema: funcionalidades, regras, resultados esperados e detalhes técnicos necessários.
 3. Capítulo de banco de dados apenas quando nomes ou tipos de tabelas/campos forem obrigatórios; do contrário, modelagem livre.
-4. Último capítulo de observações: detalhes adicionais, URL e subpasta de publicação, entregáveis e orientações sobre README.
+4. Último capítulo de observações, se necessário: detalhes adicionais indispensáveis e endereço de acesso, de forma breve, sem especificações de versão, orientações de entrega ou listas de itens dispensados.
 
-O README.md é opcional para justificar interpretações e decisões que possam parecer incorretas. Não exigir nem descontar por ausência. Justificar não torna automaticamente correto um comportamento contrário ao enunciado.
+O README.md é opcional para justificar interpretações e decisões que possam parecer incorretas. Não exigir nem descontar por ausência; não acrescentar essa orientação ao enunciado. Justificar não torna automaticamente correto um comportamento contrário ao enunciado.
 
-A aplicação acessível é sempre obrigatória. Defina por prova se também exige banco, dump SQL e/ou código-fonte; não exigir todos automaticamente.
+A aplicação acessível é sempre obrigatória. Não acrescentar exigências de entrega de dump SQL ou código-fonte por padrão. Requisitos funcionais de persistência devem constar na parte correspondente do sistema.
 
 Dê liberdade de implementação. Especifique contratos necessários à correção, como rotas e corpos de requisição. Exemplos representativos incluem rota, corpo quando aplicável e código HTTP, podendo mostrar respostas para estabelecer o padrão. Não precisam cobrir todos os casos: o restante deve ser dedutível das regras e exemplos. Não penalizar decisões que permaneçam livres ou ambíguas.
 

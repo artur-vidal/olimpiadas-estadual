@@ -1,0 +1,6 @@
+MATERIAIS DE APOIO - LIGA API
+equipes.json: dados iniciais obrigatórios; importe-os para MySQL por meio de sua implementação. Não há partidas iniciais.
+partida-exemplo.json: corpo de requisição de exemplo, não é dado inicial.
+requisicoes.http: requisições opcionais para cliente HTTP compatível; também podem ser reproduzidas em qualquer cliente HTTP já instalado. Não é necessário instalar extensão.
+Use o projeto Laravel 12 base pré-instalado do ambiente. Estes arquivos não contêm projeto Laravel, dependências ou solução.
+O enunciado PDF é a referência obrigatória. Não é exigida importação automática dos arquivos nem uso de ferramenta específica.

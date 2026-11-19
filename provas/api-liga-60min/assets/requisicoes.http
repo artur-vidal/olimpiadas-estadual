@@ -1,0 +1,20 @@
+@baseUrl = http://localhost/liga-api/api
+
+### Equipes
+GET {{baseUrl}}/equipes
+Accept: application/json
+
+### Registrar partida (altera o banco)
+POST {{baseUrl}}/partidas
+Accept: application/json
+Content-Type: application/json
+
+{"mandante_id":1,"visitante_id":2,"gols_mandante":2,"gols_visitante":1}
+
+### Partidas
+GET {{baseUrl}}/partidas
+Accept: application/json
+
+### Classificação
+GET {{baseUrl}}/classificacao
+Accept: application/json
