@@ -1,0 +1,11 @@
+{
+  "marca": "Ponto Locações",
+  "cores": {
+    "menu": "#14263D",
+    "destaque": "#167D78",
+    "fundo": "#F3F5F9",
+    "texto": "#18283D",
+    "superficie": "#FFFFFF"
+  },
+  "fonte": "Arial ou sans-serif local"
+}

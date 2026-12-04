@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PHPUnit">
+    <option name="directories">
+      <list>
+        <option value="$PROJECT_DIR$/laravel-negocios/tests/Unit" />
+        <option value="$PROJECT_DIR$/laravel-negocios/tests/Feature" />
+        <option value="$PROJECT_DIR$/provas/realizadas/api-liga/tests/Unit" />
+        <option value="$PROJECT_DIR$/provas/realizadas/api-liga/tests/Feature" />
+      </list>
+    </option>
+  </component>
+</project>

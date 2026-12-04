@@ -1,0 +1,64 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Lápis",
+      "preco_centavos": 333,
+      "ativo": true
+    },
+    {
+      "id": 2,
+      "nome": "Caderno",
+      "preco_centavos": 1500,
+      "ativo": true
+    },
+    {
+      "id": 3,
+      "nome": "Mochila",
+      "preco_centavos": 10000,
+      "ativo": true
+    },
+    {
+      "id": 4,
+      "nome": "Pasta",
+      "preco_centavos": 999,
+      "ativo": true
+    },
+    {
+      "id": 5,
+      "nome": "Agenda antiga",
+      "preco_centavos": 500,
+      "ativo": false
+    }
+  ],
+  "cupons": [
+    {
+      "codigo": "FIXO100",
+      "tipo": "fixo",
+      "valor": 100,
+      "minimo": 0
+    },
+    {
+      "codigo": "DEZ",
+      "tipo": "percentual",
+      "valor": 10,
+      "minimo": 1000
+    },
+    {
+      "codigo": "TOTAL",
+      "tipo": "fixo",
+      "valor": 50000,
+      "minimo": 0
+    }
+  ],
+  "zonas": [
+    {
+      "id": "centro",
+      "tarifa_centavos": 1500
+    },
+    {
+      "id": "interior",
+      "tarifa_centavos": 3000
+    }
+  ]
+}

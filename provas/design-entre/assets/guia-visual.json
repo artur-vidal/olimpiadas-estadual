@@ -1,0 +1,22 @@
+{
+  "paleta": {
+    "fundo": "#F4F0E7",
+    "texto": "#20251F",
+    "destaque": "#F05A35",
+    "apoio": "#C9D9BA",
+    "secundario": "#726F65"
+  },
+  "tipografia": "Arial, sans-serif; pesos regular e bold",
+  "desktop": {
+    "largura": 1440,
+    "margem_lateral": 80,
+    "cabecalho_altura": 94
+  },
+  "mobile": {
+    "largura": 390,
+    "margem_lateral": 20,
+    "cabecalho_altura": 94
+  },
+  "regras": "Referências PNG em escala 1:1. Altura é o conteúdo integral, exceto modal e menu. Acima de 1440px, centralizar o conteúdo em área máxima de 1280px. Em larguras até 767px, usar composição móvel. De 768 a 1439px, adaptar a composição desktop sem sobreposição ou rolagem horizontal.",
+  "estados": "Hover: fundo laranja e texto escuro nos botões; links com sublinhado. Foco por teclado: contorno laranja de 3px, afastado 3px. Aba ativa: fundo escuro e texto claro. Abas inativas: fundo claro e contorno escuro."
+}

@@ -1,16 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PublishConfigData" autoUpload="Always" serverName="Servidor" remoteFilesAllowedToDisappearOnAutoupload="false" autoUploadExternalChanges="true">
+  <component name="PublishConfigData" autoUpload="Always" serverName="Servidor" confirmBeforeDeletion="false" autoUploadExternalChanges="true">
+    <option name="confirmBeforeDeletion" value="false" />
     <serverData>
       <paths name="Servidor">
         <serverdata>
           <mappings>
             <mapping deploy="/vue-transicoes" local="$PROJECT_DIR$/vue-transicoes/dist" web="/vue-transicoes" />
             <mapping deploy="/laravel-negocios-src" local="$PROJECT_DIR$/laravel-negocios" web="/laravel-negocios" />
+            <mapping deploy="/api-liga-src" local="$PROJECT_DIR$/provas/realizadas/api-liga" web="/api-liga" />
           </mappings>
           <excludedPaths>
             <excludedPath local="true" path="$PROJECT_DIR$/laravel-negocios/vendor" />
             <excludedPath local="true" path="$PROJECT_DIR$/laravel-negocios/composer.lock" />
+            <excludedPath local="true" path="$PROJECT_DIR$/provas/realizadas/api-liga/vendor" />
+            <excludedPath local="true" path="$PROJECT_DIR$/provas/realizadas/api-liga/composer.lock" />
           </excludedPaths>
         </serverdata>
       </paths>

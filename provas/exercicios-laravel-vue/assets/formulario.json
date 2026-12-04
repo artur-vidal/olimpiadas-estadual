@@ -1,0 +1,124 @@
+{
+  "esquemas": {
+    "viagem": [
+      {
+        "key": "solicitante",
+        "label": "Solicitante",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "destino",
+        "label": "Destino",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "internacional",
+        "label": "Internacional",
+        "type": "checkbox"
+      },
+      {
+        "key": "passaporte",
+        "label": "Passaporte",
+        "type": "text",
+        "required": true,
+        "visibleWhen": {
+          "field": "internacional",
+          "equals": true
+        }
+      },
+      {
+        "key": "passageiros",
+        "label": "Passageiros",
+        "type": "repeater",
+        "min": 1,
+        "max": 6,
+        "fields": [
+          {
+            "key": "nome",
+            "label": "Nome",
+            "type": "text",
+            "required": true
+          },
+          {
+            "key": "idade",
+            "label": "Idade",
+            "type": "number",
+            "required": true,
+            "min": 0,
+            "max": 120
+          }
+        ]
+      }
+    ],
+    "equipamento": [
+      {
+        "key": "solicitante",
+        "label": "Solicitante",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "tipo",
+        "label": "Tipo",
+        "type": "select",
+        "required": true,
+        "options": [
+          {
+            "value": "notebook",
+            "label": "Notebook"
+          },
+          {
+            "value": "monitor",
+            "label": "Monitor"
+          }
+        ]
+      },
+      {
+        "key": "quantidade",
+        "label": "Quantidade",
+        "type": "number",
+        "required": true,
+        "min": 1,
+        "max": 20
+      },
+      {
+        "key": "memoria",
+        "label": "Memória (GB)",
+        "type": "number",
+        "required": true,
+        "min": 8,
+        "max": 128,
+        "visibleWhen": {
+          "field": "tipo",
+          "equals": "notebook"
+        }
+      }
+    ]
+  },
+  "exemplos": {
+    "viagem": {
+      "solicitante": "Maria",
+      "destino": "Lisboa",
+      "internacional": true,
+      "passaporte": "AB123456",
+      "passageiros": [
+        {
+          "nome": "Maria",
+          "idade": 30
+        },
+        {
+          "nome": "Pedro",
+          "idade": 28
+        }
+      ]
+    },
+    "equipamento": {
+      "solicitante": "Carlos",
+      "tipo": "notebook",
+      "quantidade": 2,
+      "memoria": 16
+    }
+  }
+}
