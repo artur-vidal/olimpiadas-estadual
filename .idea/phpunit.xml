@@ -5,6 +5,8 @@
       <list>
         <option value="$PROJECT_DIR$/laravel-negocios/tests/Unit" />
         <option value="$PROJECT_DIR$/laravel-negocios/tests/Feature" />
+        <option value="$PROJECT_DIR$/provas/realizadas/api-liga/tests/Unit" />
+        <option value="$PROJECT_DIR$/provas/realizadas/api-liga/tests/Feature" />
       </list>
     </option>
   </component>

@@ -1,0 +1,13 @@
+DICIONÁRIO DOS DADOS DE APOIO
+UTF-8, vírgula, cabeçalho; datas ISO (AAAA-MM-DD); valores em reais com ponto decimal. Códigos são texto e referências usam os códigos dos arquivos correspondentes. ativo: 0=inativo, 1=ativo. Valores decimais vazios não são utilizados.
+categorias: codigo, nome.
+clientes: codigo, nome, documento (texto de 11 dígitos com zeros iniciais), email, telefone (texto), ativo.
+equipamentos: codigo, categoria (categorias.codigo), nome, diaria, ativo.
+unidades: codigo, equipamento (equipamentos.codigo), serie, ativo.
+reservas: codigo, cliente (clientes.codigo), inicio, fim, status (rascunho, confirmada, cancelada, convertida). As canceladas iniciais têm motivo "Cancelamento solicitado pelo cliente".
+itens_reserva: reserva (reservas.codigo), unidade (unidades.codigo); o par é único.
+contratos: codigo, reserva (reservas.codigo ou vazio para retirada direta), cliente (clientes.codigo), inicio, prevista, status (aberto, encerrado).
+itens_contrato: contrato (contratos.codigo), unidade (unidades.codigo), diaria_aplicada (congelada), devolvida_em (vazio significa pendente), avaria; o par é único.
+manutencoes: codigo, unidade (unidades.codigo), inicio, fim (previsto), motivo, custo, status (aberta, concluida). As concluídas iniciais foram concluídas na data fim.
+pagamentos: codigo, contrato (contratos.codigo), data, valor, meio (pix, dinheiro, cartao).
+Os dados iniciais incluem histórico anterior à data operacional, importado como histórico e não sujeito à restrição de criação de novas operações no passado. O total dos contratos é derivado dos itens; os arquivos não contêm saldos pré-calculados.

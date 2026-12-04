@@ -1,0 +1,5 @@
+transacao_id;referencia;valor_centavos;data
+TX01;H-01;18000;2026-11-01
+TX02;H-02;12000;2026-11-02
+TX04;H-01;200;2026-11-04
+TX06;H-01;3000;2026-11-05

@@ -1,0 +1,51 @@
+{
+  "contratos": [
+    {
+      "id": 1,
+      "referencia": "H-01"
+    },
+    {
+      "id": 2,
+      "referencia": "H-02"
+    }
+  ],
+  "parcelas": [
+    {
+      "id": 1,
+      "contrato_id": 1,
+      "vencimento": "2026-10-10",
+      "valor_centavos": 10000,
+      "pago_centavos": 0
+    },
+    {
+      "id": 2,
+      "contrato_id": 1,
+      "vencimento": "2026-11-10",
+      "valor_centavos": 12000,
+      "pago_centavos": 0
+    },
+    {
+      "id": 3,
+      "contrato_id": 1,
+      "vencimento": "2026-12-10",
+      "valor_centavos": 12000,
+      "pago_centavos": 0
+    },
+    {
+      "id": 4,
+      "contrato_id": 2,
+      "vencimento": "2026-10-10",
+      "valor_centavos": 5000,
+      "pago_centavos": 0
+    },
+    {
+      "id": 5,
+      "contrato_id": 2,
+      "vencimento": "2026-11-10",
+      "valor_centavos": 5000,
+      "pago_centavos": 0
+    }
+  ],
+  "recebimentos": [],
+  "credito": []
+}

@@ -1,0 +1,66 @@
+{
+  "eventos": [
+    {
+      "hora": "10:00",
+      "tipo": "CONVERSA",
+      "titulo": "O que nos aproxima",
+      "local": "Galpão A",
+      "arte": "encontros.png"
+    },
+    {
+      "hora": "11:30",
+      "tipo": "EXPOSIÇÃO",
+      "titulo": "Territórios em movimento",
+      "local": "Galeria Norte",
+      "arte": "territorios.png"
+    },
+    {
+      "hora": "14:00",
+      "tipo": "OFICINA",
+      "titulo": "Imprimir o amanhã",
+      "local": "Ateliê 02",
+      "arte": "oficina.png"
+    },
+    {
+      "hora": "16:00",
+      "tipo": "CONVERSA",
+      "titulo": "A cidade como encontro",
+      "local": "Pátio Central",
+      "arte": "encontros.png"
+    },
+    {
+      "hora": "18:00",
+      "tipo": "PERFORMANCE",
+      "titulo": "Corpos em trânsito",
+      "local": "Galpão A",
+      "arte": "territorios.png"
+    },
+    {
+      "hora": "20:00",
+      "tipo": "MÚSICA",
+      "titulo": "Frequências coletivas",
+      "local": "Pátio Central",
+      "arte": "oficina.png"
+    }
+  ],
+  "duvidas": [
+    [
+      "Preciso retirar ingresso?",
+      "A entrada é gratuita. As oficinas têm retirada de senha no Ateliê 02, uma hora antes de cada atividade."
+    ],
+    [
+      "O espaço é acessível?",
+      "Todos os ambientes possuem acesso sem degraus, banheiros acessíveis e equipe de acolhimento."
+    ],
+    [
+      "Posso levar crianças?",
+      "Sim. Crianças devem estar acompanhadas de uma pessoa responsável durante toda a visita."
+    ]
+  ],
+  "festival": "ENTRE - Festival de encontros",
+  "data": "12 a 14 de junho de 2027",
+  "endereco": "Rua do Porto, 240 - Bairro das Artes",
+  "cidade": "Santa Aurora",
+  "horario": "Todos os dias, das 10h às 22h",
+  "entrada": "Entrada gratuita"
+}

@@ -1,0 +1,6 @@
+codigo,nome,documento,email,telefone,ativo
+CL069,Cliente Correto,00000000069,novo@exemplo.test,11999999999,1
+CL070,,00000000070,sem-nome@exemplo.test,11999999999,1
+CL071,Duplicado,00000000001,dup@exemplo.test,11999999999,1
+CL072,Email inválido,00000000072,invalido,11999999999,1
+CL069,Código repetido,00000000073,outro@exemplo.test,11999999999,1

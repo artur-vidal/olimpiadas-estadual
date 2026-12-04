@@ -1,0 +1,25 @@
+codigo,categoria,nome,diaria,ativo
+EQ001,CA01,Projetor,32.00,1
+EQ002,CA01,Caixa amplificada,39.00,1
+EQ003,CA01,Microfone,46.00,1
+EQ004,CA01,Mesa de som,53.00,1
+EQ005,CA02,Refletor LED,60.00,1
+EQ006,CA02,Kit tripé,67.00,1
+EQ007,CA02,Painel LED,74.00,1
+EQ008,CA02,Moving head,81.00,1
+EQ009,CA03,Notebook,88.00,1
+EQ010,CA03,Tablet,95.00,1
+EQ011,CA03,Monitor,102.00,1
+EQ012,CA03,Impressora,109.00,1
+EQ013,CA04,Furadeira,116.00,1
+EQ014,CA04,Serra circular,123.00,1
+EQ015,CA04,Lixadeira,130.00,1
+EQ016,CA04,Parafusadeira,137.00,1
+EQ017,CA05,Roçadeira,144.00,1
+EQ018,CA05,Cortador de grama,151.00,1
+EQ019,CA05,Soprador,158.00,1
+EQ020,CA05,Podador,165.00,1
+EQ021,CA06,Extratora,172.00,1
+EQ022,CA06,Lavadora,179.00,1
+EQ023,CA06,Aspirador,186.00,1
+EQ024,CA06,Enceradeira,193.00,1
