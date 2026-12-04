@@ -8,5 +8,10 @@
   <component name="LaravelIdeaMainSettings">
     <option name="frameworkFound" value="true" />
     <option name="laravelBasePath" value="laravel-negocios" />
+    <option name="translation">
+      <LaravelTranslation>
+        <option name="defaultLanguageFromConfig" value="pt_BR" />
+      </LaravelTranslation>
+    </option>
   </component>
 </project>
