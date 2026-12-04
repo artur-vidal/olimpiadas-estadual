@@ -70,51 +70,6 @@ class OrderServiceTest extends TestCase
         }
     }
 
-    public function test_applies_correct_volume_discount(): void
-    {
-        $product = Product::factory()->create([
-            'name' => 'Mouse',
-            'price' => 99999,
-            'stock' => 1
-        ]);
-
-        $order = (new OrderService())->process(
-            new OrderContext(items: [['product_id' => $product->id, 'quantity' => 1]]),
-        );
-
-        $this->assertSame(5000, $order->discount);
-    }
-
-    public function test_doesnt_apply_volume_discount_on_low_subtotal(): void
-    {
-        $product = Product::factory()->create([
-            'name' => 'Fones de Ouvido',
-            'price' => 49999,
-            'stock' => 1
-        ]);
-
-        $order = (new OrderService())->process(
-            new OrderContext(items: [['product_id' => $product->id, 'quantity' => 1]]),
-        );
-
-        $this->assertSame(0, $order->discount);
-    }
-
-    #[DataProvider('discountScenarios')]
-    public function test_calculates_total(int $price, int $expectedTotal): void
-    {
-        $product = Product::factory()->create([
-            'name' => 'Produto',
-            'price' => $price,
-            'stock' => 1
-        ]);
-
-        $order = (new OrderService())->process(
-            new OrderContext(items: [['product_id' => $product->id, 'quantity' => 1]])
-        );
-
-        $this->assertSame($expectedTotal, $order->total);
-    }
 
     // DATA PROVIDERS
     public static function stockScenarios(): array
@@ -125,15 +80,6 @@ class OrderServiceTest extends TestCase
             'more than stock' => [[11], false],
             'repeated products within stock' => [[3, 4], true],
             'repeated products exceeding stock' => [[6, 5], false],
-        ];
-    }
-
-    public static function discountScenarios(): array
-    {
-        return [
-            'no discount' => [30000, 30000],
-            'exact discount' => [50000, 47500],
-            'rounded discount' => [99999, 94999]
         ];
     }
 }

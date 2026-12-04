@@ -18,7 +18,7 @@ class ProductFactory extends Factory
     public function definition(): array
     {
         return [
-            'name' => fake()->words(3, true),
+            'name' => mb_ucfirst(fake()->word()),
             'price' => fake()->numberBetween(100, 3000000),
             'stock' => fake()->numberBetween(20, 10000)
         ];
